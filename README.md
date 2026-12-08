@@ -8,6 +8,16 @@ A multiple-choice quiz built with Python and FastAPI. Players answer a series of
 
 ## How to run it
 
+### With Docker
+
+    docker run -d --name things -p 8080:8000 pierrmon/team-07:v1
+
+Then open http://localhost:8080. Or build it yourself: `docker build -t things:dev .`
+
+More about the container: [docs/container.md](docs/container.md)
+
+### Without Docker
+
 You need Python 3.10 or newer.
 
 ```bash
@@ -80,4 +90,4 @@ How the team worked:
 - 2026-11-13: Gemini, used for modifications of the storage.py code, the result was reviewed by Ventspils and later tested succesfully
 - 2026-11-13: Claude, used for modification of the quiz.py code, checked by Pierrmon by review and testing in the terminal
 - 2026-11-13: Claude, used for constricting the skeleton structure of the routing, reiewed by TownMax
-
+- 2026-12-08: Claude, used for explaining the reasons behind the Dockerfile steps, checked by comparing it with the Dockerfile and running the image
