@@ -10,7 +10,7 @@ A multiple-choice quiz built with Python and FastAPI. Players answer a series of
 
 ### With Docker
 
-    docker run -d --name things -p 8080:8000 pierrmon/team-07:v1
+    docker run -d --name things -p 8080:8000 pierrmon/team-07:stage-2
 
 Then open http://localhost:8080. Or build it yourself: `docker build -t things:dev .`
 
